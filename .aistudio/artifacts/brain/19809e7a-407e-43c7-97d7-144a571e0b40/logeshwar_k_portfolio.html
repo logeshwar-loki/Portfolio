@@ -1,0 +1,3817 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Logeshwar K — Computer Science &amp; Engineering Student | Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Logeshwar K, third-year Computer Science and Engineering student at IFET College of Engineering interested in software development, AI/ML, full stack development, and embedded systems." />
+  <meta name="theme-color" content="#0B1220" />
+  <meta property="og:title" content="Logeshwar K — Computer Science &amp; Engineering Student | Aspiring Software Developer" />
+  <meta property="og:description" content="Third-year CSE student building practical software, AI/ML, full stack, and embedded solutions to real-world problems." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Logeshwar K — Aspiring Software Developer" />
+  <meta name="twitter:description" content="Computer Science and Engineering student building practical software, AI/ML, and full-stack solutions." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-base: #0B1220;
+      --bg-surface: #111A2E;
+      --bg-surface-hover: #16213A;
+      --bg-elevated: #141F36;
+      --border-subtle: rgba(148, 163, 184, 0.14);
+      --border-strong: rgba(148, 163, 184, 0.28);
+
+      --text-primary: #F1F5F9;
+      --text-secondary: #CBD5E1;
+      --text-muted: #94A3B8;
+
+      --accent-emerald: #10B981;
+      --accent-teal: #14B8A6;
+      --accent-cyan: #22D3EE;
+      --accent-ink: #041311;
+      --accent-tint: rgba(16, 185, 129, 0.12);
+      --accent-border: rgba(16, 185, 129, 0.34);
+
+      --amber-tint: rgba(245, 158, 11, 0.12);
+      --amber-border: rgba(245, 158, 11, 0.34);
+      --amber-text: #FCD34D;
+
+      --sky-tint: rgba(34, 211, 238, 0.1);
+      --sky-border: rgba(34, 211, 238, 0.3);
+      --sky-text: #67E8F9;
+
+      --slate-tint: rgba(148, 163, 184, 0.08);
+
+      --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+      --container-max: 1160px;
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --transition-fast: 180ms cubic-bezier(0.16, 1, 0.3, 1);
+      --shadow-card: 0 12px 32px -16px rgba(2, 6, 23, 0.7);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-base);
+      color: var(--text-primary);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background-color: var(--bg-base);
+      background-image:
+        radial-gradient(900px 500px at 12% -5%, rgba(16, 185, 129, 0.07), transparent 60%),
+        radial-gradient(700px 440px at 90% 10%, rgba(34, 211, 238, 0.05), transparent 65%);
+      color: var(--text-primary);
+      line-height: 1.65;
+      letter-spacing: 0.01em;
+      overflow-x: hidden;
+    }
+
+    body.modal-open {
+      overflow: hidden;
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      font-family: var(--font-display);
+      color: var(--text-primary);
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    ul, ol {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--accent-cyan);
+      outline-offset: 3px;
+    }
+
+    /* Skip Link */
+    .skip-link {
+      position: absolute;
+      top: -100px;
+      left: 16px;
+      z-index: 200;
+      padding: 12px 18px;
+      background: var(--accent-emerald);
+      color: var(--accent-ink);
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      transition: top var(--transition-fast);
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header (3-Zone Top Bar Contract) */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background: rgba(11, 18, 32, 0.86);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 32px;
+      height: 64px;
+    }
+
+    .brand-mark {
+      font-family: var(--font-display);
+      font-size: 1.0625rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .primary-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-link {
+      position: relative;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      padding: 8px 0;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color var(--transition-fast);
+    }
+
+    .nav-link::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 2px;
+      height: 2px;
+      border-radius: 1px;
+      background: var(--accent-emerald);
+      transform: scaleX(0);
+      transform-origin: left center;
+      transition: transform var(--transition-fast);
+    }
+
+    .nav-link:hover,
+    .nav-link.is-active {
+      color: var(--text-primary);
+    }
+
+    .nav-link.is-active::after,
+    .nav-link:hover::after {
+      transform: scaleX(1);
+    }
+
+    .header-action {
+      display: flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      white-space: nowrap;
+      flex-shrink: 0;
+      border: 1px solid transparent;
+      transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+    }
+
+    .btn-sm {
+      min-height: 40px;
+      padding: 8px 16px;
+      font-size: 0.875rem;
+    }
+
+    .btn-primary {
+      background: var(--accent-emerald);
+      color: var(--accent-ink);
+    }
+
+    .btn-primary:hover {
+      background: #34D399;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--bg-surface-hover);
+      border-color: var(--accent-border);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary[aria-disabled="true"],
+    .btn-secondary:disabled {
+      opacity: 0.58;
+      cursor: not-allowed;
+      transform: none;
+    }
+
+    .btn-secondary[aria-disabled="true"]:hover,
+    .btn-secondary:disabled:hover {
+      background: var(--bg-surface);
+      border-color: var(--border-strong);
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--text-secondary);
+      border-color: var(--border-subtle);
+    }
+
+    .btn-ghost:hover {
+      color: var(--text-primary);
+      border-color: var(--border-strong);
+      background: rgba(148, 163, 184, 0.06);
+      transform: translateY(-1px);
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      color: var(--text-secondary);
+      transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .icon-btn:hover {
+      color: var(--text-primary);
+      border-color: var(--accent-border);
+      background: var(--bg-surface-hover);
+      transform: translateY(-1px);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--radius-sm);
+      background: transparent;
+      border: 1px solid var(--border-subtle);
+      color: var(--text-primary);
+    }
+
+    .mobile-drawer {
+      display: none;
+      border-top: 1px solid var(--border-subtle);
+      background: var(--bg-base);
+      padding: 16px 24px 24px;
+    }
+
+    .mobile-drawer.is-open {
+      display: block;
+    }
+
+    .mobile-nav-list {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-nav-link {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .mobile-nav-link:hover,
+    .mobile-nav-link.is-active {
+      background: var(--bg-surface);
+      color: var(--text-primary);
+    }
+
+    /* Sections */
+    .section {
+      padding: 72px 0;
+    }
+
+    .section-tight {
+      padding: 40px 0;
+    }
+
+    .section-divider {
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      color: var(--accent-teal);
+      margin-bottom: 8px;
+    }
+
+    .section-title {
+      font-size: clamp(1.625rem, 2.8vw, 2.25rem);
+      font-weight: 700;
+      text-wrap: balance;
+    }
+
+    .section-subtitle {
+      margin-top: 10px;
+      max-width: 64ch;
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Hero */
+    .hero-section {
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(260px, 0.75fr);
+      gap: 48px;
+      align-items: center;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .hero-meta-line {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+    }
+
+    .hero-meta-accent {
+      color: var(--accent-emerald);
+      font-weight: 500;
+    }
+
+    .hero-title {
+      font-size: clamp(2.25rem, 4.4vw, 3.625rem);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      text-wrap: balance;
+      margin-bottom: 12px;
+    }
+
+    .hero-role {
+      font-family: var(--font-display);
+      font-size: clamp(1.0625rem, 1.7vw, 1.25rem);
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 20px;
+    }
+
+    .hero-positioning {
+      font-size: 1.0625rem;
+      line-height: 1.7;
+      color: var(--text-muted);
+      max-width: 60ch;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .hero-socials {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .social-text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .social-text-link:hover {
+      color: var(--text-primary);
+      border-color: var(--accent-border);
+      background: var(--bg-surface-hover);
+    }
+
+    .hero-portrait-card {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: transparent;
+      border: none;
+      padding: 12px;
+      overflow: visible;
+    }
+
+    .hero-portrait-card::before {
+      content: "";
+      position: absolute;
+      width: 340px;
+      height: 340px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.14) 0%, rgba(34, 211, 238, 0.05) 45%, transparent 72%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .portrait-frame {
+      position: relative;
+      z-index: 1;
+      width: min(100%, 296px);
+      aspect-ratio: 1 / 1;
+      border-radius: 50%;
+      border: 1px dashed var(--border-strong);
+      background: rgba(11, 18, 32, 0.65);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      overflow: hidden;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .portrait-frame.has-photo {
+      border-style: solid;
+      border-width: 2px;
+      border-color: var(--accent-border);
+      box-shadow: 0 0 0 8px rgba(16, 185, 129, 0.07), 0 22px 44px -16px rgba(2, 6, 23, 0.8);
+      padding: 0;
+    }
+
+    .portrait-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 12%;
+      display: block;
+    }
+
+    .portrait-placeholder-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      line-height: 1.4;
+    }
+
+    .portrait-caption {
+      position: relative;
+      margin-top: 16px;
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      text-align: center;
+    }
+
+    /* Highlights Strip */
+    .highlights-strip {
+      padding: 24px 0 40px;
+    }
+
+    .highlights-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .highlight-item {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 6px;
+      transition: border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .highlight-item:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .highlight-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent-teal);
+    }
+
+    .highlight-value {
+      font-family: var(--font-display);
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .highlight-sub {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 6px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 8px 14px;
+      border: 1px solid transparent;
+      border-radius: var(--radius-sm);
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.875rem;
+      font-weight: 500;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color var(--transition-fast), color var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .filter-btn:hover {
+      color: var(--text-primary);
+      background: rgba(148, 163, 184, 0.07);
+    }
+
+    .filter-btn.is-active {
+      background: var(--accent-tint);
+      color: var(--accent-emerald);
+      border-color: var(--accent-border);
+    }
+
+    /* Projects Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 24px;
+    }
+
+    .project-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+    }
+
+    .project-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      box-shadow: var(--shadow-card);
+    }
+
+    .project-card[hidden] {
+      display: none;
+    }
+
+    .project-thumb {
+      position: relative;
+      height: 176px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--border-subtle);
+      overflow: hidden;
+    }
+
+    .project-thumb-svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+
+    .project-thumb-top {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .thumb-icon-box {
+      width: 38px;
+      height: 38px;
+      border-radius: 8px;
+      background: rgba(11, 18, 32, 0.72);
+      border: 1px solid rgba(241, 245, 249, 0.14);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--text-primary);
+    }
+
+    .project-body {
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 14px;
+    }
+
+    .project-domain-line {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+    }
+
+    .project-title {
+      font-size: 1.1875rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+
+    .project-summary {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.55;
+      flex: 1;
+    }
+
+    /* Status badge (explicit icon + label, subtle architectural frame) */
+    .status-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      width: fit-content;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 500;
+      line-height: 1.3;
+    }
+
+    .status-prototype {
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: #6EE7B7;
+    }
+
+    .status-hackathon {
+      background: var(--sky-tint);
+      border: 1px solid var(--sky-border);
+      color: var(--sky-text);
+    }
+
+    .status-academic {
+      background: var(--amber-tint);
+      border: 1px solid var(--amber-border);
+      color: var(--amber-text);
+    }
+
+    .status-concept {
+      background: var(--slate-tint);
+      border: 1px solid var(--border-strong);
+      color: var(--text-secondary);
+    }
+
+    /* Architectural Tech Tags */
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tech-chip {
+      display: inline-flex;
+      align-items: center;
+      padding: 4px 9px;
+      border-radius: var(--radius-sm);
+      background: rgba(148, 163, 184, 0.07);
+      border: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-secondary);
+      white-space: nowrap;
+    }
+
+    .project-card-footer {
+      padding-top: 8px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    /* About & Education */
+    .about-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.9fr);
+      gap: 32px;
+      align-items: start;
+    }
+
+    .about-card,
+    .info-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .about-prose {
+      font-size: 1.03125rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+
+    .about-prose + .about-prose {
+      margin-top: 16px;
+    }
+
+    .fact-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .fact-row {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .fact-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .fact-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    .fact-value {
+      font-weight: 600;
+      color: var(--text-primary);
+      font-size: 0.96875rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .skill-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .skill-card-head {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--accent-emerald);
+    }
+
+    .skill-card-title {
+      font-size: 1.0625rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .skill-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .skill-chip {
+      padding: 6px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(11, 18, 32, 0.65);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    /* Internship Vertical Timeline */
+    .timeline {
+      position: relative;
+      padding-left: 32px;
+      max-width: 820px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(180deg, var(--accent-emerald), rgba(20, 184, 166, 0.2));
+    }
+
+    .timeline-item {
+      position: relative;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+    }
+
+    .timeline-dot {
+      position: absolute;
+      left: -32px;
+      top: 28px;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: var(--bg-base);
+      border: 3px solid var(--accent-emerald);
+    }
+
+    .timeline-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 6px;
+    }
+
+    .timeline-role {
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .timeline-duration {
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      color: var(--accent-teal);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .timeline-org {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-secondary);
+      margin-bottom: 18px;
+    }
+
+    .bullet-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bullet-list li {
+      position: relative;
+      padding-left: 18px;
+      color: var(--text-secondary);
+      font-size: 0.96875rem;
+    }
+
+    .bullet-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      border-radius: 2px;
+      background: var(--accent-emerald);
+    }
+
+    .timeline-actions {
+      margin-top: 20px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Certifications Gallery */
+    .cert-group + .cert-group {
+      margin-top: 36px;
+    }
+
+    .cert-group-title {
+      font-size: 1.125rem;
+      font-weight: 700;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .cert-grid-two {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .cert-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color var(--transition-fast), transform var(--transition-fast);
+    }
+
+    .cert-card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .cert-card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .cert-doc-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: var(--accent-emerald);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .cert-body {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      flex: 1;
+    }
+
+    .cert-issuer {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent-teal);
+    }
+
+    .cert-title {
+      font-family: var(--font-display);
+      font-size: 1.0625rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .cert-meta-line {
+      font-size: 0.84375rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .cert-actions {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Achievements */
+    .achievements-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .achievement-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .achievement-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+      color: var(--accent-emerald);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .achievement-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.4;
+    }
+
+    .achievement-meta {
+      margin-top: 4px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    /* Education */
+    .education-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .education-degree {
+      font-size: 1.25rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .education-college {
+      font-size: 1rem;
+      color: var(--text-secondary);
+    }
+
+    .education-stage {
+      font-family: var(--font-mono);
+      font-size: 0.875rem;
+      color: var(--accent-teal);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-tint);
+      border: 1px solid var(--accent-border);
+    }
+
+    /* Contact */
+    .contact-panel {
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    .contact-lead {
+      font-size: 1.03125rem;
+      color: var(--text-secondary);
+      margin-top: 12px;
+      max-width: 52ch;
+    }
+
+    .contact-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: rgba(11, 18, 32, 0.72);
+      border: 1px solid var(--border-subtle);
+    }
+
+    .contact-row-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .contact-row-label {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+    }
+
+    .contact-row-value {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9375rem;
+      color: var(--text-primary);
+      word-break: break-word;
+    }
+
+    .contact-row-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    .copy-feedback {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--accent-emerald);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-subtle);
+      padding: 32px 0;
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .footer-links a:hover {
+      color: var(--text-primary);
+    }
+
+    /* Back to Top */
+    .back-to-top {
+      position: fixed;
+      right: 24px;
+      bottom: 24px;
+      z-index: 60;
+      width: 44px;
+      height: 44px;
+      border-radius: var(--radius-sm);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity var(--transition-fast), transform var(--transition-fast), border-color var(--transition-fast);
+    }
+
+    .back-to-top.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .back-to-top:hover {
+      border-color: var(--accent-emerald);
+    }
+
+    /* Accessible Project Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(5, 9, 18, 0.82);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity var(--transition-fast);
+    }
+
+    .modal-backdrop.is-open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-dialog {
+      width: 100%;
+      max-width: 880px;
+      max-height: min(90vh, 920px);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: translateY(10px) scale(0.99);
+      transition: transform var(--transition-fast);
+    }
+
+    .modal-backdrop.is-open .modal-dialog {
+      transform: translateY(0) scale(1);
+    }
+
+    .modal-header {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 26px;
+      border-bottom: 1px solid var(--border-subtle);
+      background: rgba(11, 18, 32, 0.55);
+    }
+
+    .modal-title {
+      font-size: clamp(1.3125rem, 2.2vw, 1.625rem);
+      font-weight: 700;
+    }
+
+    .modal-tagline {
+      margin-top: 6px;
+      font-size: 0.96875rem;
+      color: var(--accent-teal);
+    }
+
+    .modal-body {
+      padding: 26px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .modal-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 26px;
+      border-top: 1px solid var(--border-subtle);
+      background: rgba(11, 18, 32, 0.55);
+    }
+
+    .modal-block {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .modal-block-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+    }
+
+    .modal-meta-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 24px;
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: rgba(11, 18, 32, 0.55);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .modal-meta-item strong {
+      color: var(--text-primary);
+      font-weight: 600;
+    }
+
+    .modal-prose {
+      font-size: 0.96875rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+    }
+
+    .modal-notice {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: var(--amber-tint);
+      border: 1px solid var(--amber-border);
+      color: var(--amber-text);
+      font-size: 0.875rem;
+      line-height: 1.55;
+    }
+
+    .modal-two-col {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .modal-subpanel {
+      padding: 18px;
+      border-radius: var(--radius-md);
+      background: rgba(11, 18, 32, 0.52);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .modal-subpanel-planned {
+      border-style: dashed;
+      border-color: var(--border-strong);
+      background: rgba(11, 18, 32, 0.35);
+    }
+
+    .workflow-flow {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .workflow-step {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      background: rgba(11, 18, 32, 0.68);
+      border: 1px solid var(--border-subtle);
+      font-size: 0.8125rem;
+      color: var(--text-primary);
+    }
+
+    .workflow-num {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--accent-emerald);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .workflow-arrow {
+      color: var(--text-muted);
+      font-size: 0.875rem;
+    }
+
+    .numbered-steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 10px;
+    }
+
+    .numbered-step-card {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: rgba(11, 18, 32, 0.65);
+      border: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .numbered-step-badge {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--accent-ink);
+      background: var(--accent-emerald);
+      width: 22px;
+      height: 22px;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .condition-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .condition-card {
+      padding: 14px 16px;
+      border-radius: var(--radius-md);
+      background: rgba(16, 185, 129, 0.08);
+      border: 1px solid var(--accent-border);
+    }
+
+    .condition-card-title {
+      font-family: var(--font-display);
+      font-size: 0.9375rem;
+      font-weight: 700;
+      color: #6EE7B7;
+      margin-bottom: 4px;
+    }
+
+    .condition-card-desc {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+    }
+
+    .stack-groups {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .stack-group {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .stack-group-label {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* PDF Certificate Viewer Modal */
+    .pdf-modal-dialog {
+      max-width: 960px;
+      height: min(90vh, 880px);
+    }
+
+    .pdf-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 26px;
+      background: rgba(11, 18, 32, 0.78);
+      border-bottom: 1px solid var(--border-subtle);
+      font-family: var(--font-mono);
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .pdf-toolbar-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .pdf-zoom-btn {
+      min-width: 34px;
+      min-height: 34px;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border-subtle);
+      background: var(--bg-surface);
+      color: var(--text-primary);
+      font-family: var(--font-mono);
+      font-size: 0.8125rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color var(--transition-fast), background-color var(--transition-fast);
+    }
+
+    .pdf-zoom-btn:hover:not(:disabled) {
+      border-color: var(--accent-border);
+      background: var(--bg-surface-hover);
+    }
+
+    .pdf-zoom-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .pdf-zoom-label {
+      min-width: 54px;
+      text-align: center;
+      color: var(--text-secondary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pdf-modal-body {
+      padding: 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      background: #080E1A;
+      overflow: auto;
+    }
+
+    .pdf-canvas-stack {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+      width: 100%;
+    }
+
+    .pdf-page-wrap {
+      background: #ffffff;
+      border-radius: var(--radius-sm);
+      box-shadow: 0 14px 36px rgba(2, 6, 23, 0.65);
+      overflow: hidden;
+      max-width: 100%;
+    }
+
+    .pdf-page-canvas {
+      display: block;
+      max-width: 100%;
+      height: auto;
+    }
+
+    .pdf-status-box {
+      margin: auto;
+      max-width: 440px;
+      padding: 24px;
+      border-radius: var(--radius-md);
+      background: var(--bg-surface);
+      border: 1px solid var(--border-subtle);
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      color: var(--text-secondary);
+      font-size: 0.9375rem;
+    }
+
+    .pdf-status-box[hidden] {
+      display: none;
+    }
+
+    .pdf-viewer-frame {
+      width: 100%;
+      height: 100%;
+      min-height: 460px;
+      border: none;
+      border-radius: var(--radius-sm);
+      background: #0F172A;
+    }
+
+    /* Scroll reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 420ms cubic-bezier(0.16, 1, 0.3, 1), transform 420ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 1080px) {
+      .highlights-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+
+      .projects-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .cert-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 768px) {
+      .primary-nav,
+      .header-action {
+        display: none;
+      }
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .hero-section {
+        padding: 40px 0 36px;
+      }
+
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .hero-portrait-card {
+        padding: 4px 0;
+      }
+
+      .hero-portrait-card::before {
+        width: 270px;
+        height: 270px;
+      }
+
+      .portrait-frame {
+        width: min(100%, 236px);
+      }
+
+      .highlights-grid,
+      .projects-grid,
+      .about-grid,
+      .skills-grid,
+      .achievements-grid,
+      .contact-panel,
+      .modal-two-col,
+      .condition-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .cert-grid,
+      .cert-grid-two {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 52px 0;
+      }
+
+      .contact-panel,
+      .about-card,
+      .info-card,
+      .timeline-item {
+        padding: 22px;
+      }
+
+      .modal-backdrop {
+        padding: 12px;
+      }
+
+      .modal-header,
+      .modal-body,
+      .modal-footer {
+        padding: 18px;
+      }
+
+      .pdf-toolbar {
+        padding: 10px 18px;
+      }
+
+      .pdf-modal-body {
+        padding: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      *, *::before, *::after {
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Sticky Header (3-Zone Top Bar Contract) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark">Logeshwar K</a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+        <a href="#about" class="nav-link" data-nav="about">About</a>
+        <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+        <a href="#internship" class="nav-link" data-nav="internship">Experience</a>
+        <a href="#contact" class="nav-link" data-nav="contact">Contact</a>
+      </nav>
+
+      <div class="header-action">
+        <a href="#contact" class="btn btn-primary btn-sm">Contact Me</a>
+      </div>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-expanded="false"
+        aria-controls="mobileDrawer"
+        aria-label="Open navigation menu"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer" aria-label="Mobile navigation">
+      <nav class="mobile-nav-list">
+        <a href="#projects" class="mobile-nav-link" data-nav="projects">Projects</a>
+        <a href="#about" class="mobile-nav-link" data-nav="about">About</a>
+        <a href="#skills" class="mobile-nav-link" data-nav="skills">Skills</a>
+        <a href="#internship" class="mobile-nav-link" data-nav="internship">Experience</a>
+        <a href="#certifications" class="mobile-nav-link" data-nav="certifications">Certifications</a>
+        <a href="#achievements" class="mobile-nav-link" data-nav="achievements">Achievements</a>
+        <a href="#education" class="mobile-nav-link" data-nav="education">Education</a>
+        <a href="#contact" class="mobile-nav-link" data-nav="contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-meta-line">
+            <span class="hero-meta-accent">Tamil Nadu, India</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>IFET College of Engineering</span>
+            <span aria-hidden="true">&middot;</span>
+            <span>Fifth Semester CSE</span>
+          </div>
+
+          <h1 class="hero-title">Logeshwar K</h1>
+          <p class="hero-role">Computer Science and Engineering Student | Aspiring Software Developer</p>
+          <p class="hero-positioning">
+            Third-year Computer Science and Engineering student interested in software development, AI/ML, and full stack development who builds practical solutions to real-world problems.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+
+            <span id="resumeActionSlot"></span>
+
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+
+          <div class="hero-socials" aria-label="Developer profiles">
+            <a
+              href="https://www.linkedin.com/in/logeshwar-k-loki"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-text-link"
+              aria-label="Logeshwar K on LinkedIn"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                <rect x="2" y="9" width="4" height="12"></rect>
+                <circle cx="4" cy="4" r="2"></circle>
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+
+            <a
+              href="https://github.com/logeshwar-loki"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="social-text-link"
+              aria-label="Logeshwar K on GitHub"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+              </svg>
+              <span>GitHub</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="hero-portrait-card" aria-label="Profile photo area">
+          <div id="profilePhotoFrame" class="portrait-frame">
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+            <span class="portrait-placeholder-label">Replace with your photo<br />Set CONFIG.PROFILE_PHOTO_URL</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Highlights Strip -->
+    <section class="highlights-strip" aria-label="Key highlights">
+      <div class="container">
+        <div class="highlights-grid">
+          <a href="#internship" class="highlight-item">
+            <span class="highlight-label">Internship</span>
+            <span class="highlight-value">Software Engineering Intern</span>
+            <span class="highlight-sub">LinesOfTech &middot; Oct 2025 – Jan 2026</span>
+          </a>
+
+          <a href="#achievements" class="highlight-item">
+            <span class="highlight-label">Recognition</span>
+            <span class="highlight-value">Certificate of Merit</span>
+            <span class="highlight-sub">HackElite 2026 &middot; SRM IST</span>
+          </a>
+
+          <a href="#projects" class="highlight-item">
+            <span class="highlight-label">National Hackathon</span>
+            <span class="highlight-value">Smart India Hackathon 2025</span>
+            <span class="highlight-sub">Team TechBloom &middot; Krishi Sakhi</span>
+          </a>
+
+          <a href="#achievements" class="highlight-item">
+            <span class="highlight-label">24-Hour Hackathon</span>
+            <span class="highlight-value">HackTronix 2.0</span>
+            <span class="highlight-sub">Sairam Engineering College</span>
+          </a>
+
+          <a href="#achievements" class="highlight-item">
+            <span class="highlight-label">24-Hour Hackathon</span>
+            <span class="highlight-value">Tech Sangamam 2026</span>
+            <span class="highlight-sub">SIMATS Engineering</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section section-divider">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Selected Engineering Work</p>
+            <h2 class="section-title">Projects &amp; Prototypes</h2>
+            <p class="section-subtitle">
+              Five academic, hackathon, hardware prototype, and technical-design projects. Select any project to inspect its architecture, workflow, role details, and future roadmap.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" class="filter-btn" data-filter="ai-ml" aria-pressed="false">AI &amp; ML</button>
+            <button type="button" class="filter-btn" data-filter="iot" aria-pressed="false">IoT &amp; Embedded</button>
+            <button type="button" class="filter-btn" data-filter="hackathon" aria-pressed="false">Hackathon</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+          </div>
+        </div>
+
+        <div id="projectsGrid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-divider reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Background</p>
+            <h2 class="section-title">About Me</h2>
+          </div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card">
+            <p class="about-prose">
+              I am a third-year Computer Science and Engineering student at IFET College of Engineering, currently in my fifth semester. I have foundational knowledge of Python, C, C++, SQL, and web technologies, and I focus my learning on software development, Artificial Intelligence, Machine Learning, and Full Stack Development.
+            </p>
+            <p class="about-prose">
+              I have built practical experience through academic projects, an industry internship, and competitive hackathons. Known as a quick learner with strong problem-solving, teamwork, and communication skills, I enjoy exploring emerging technologies and building practical solutions to real-world problems.
+            </p>
+          </div>
+
+          <aside class="info-card" aria-label="Quick profile facts">
+            <dl class="fact-list">
+              <div class="fact-row">
+                <dt class="fact-label">Current Program</dt>
+                <dd class="fact-value">B.E. Computer Science and Engineering (5th Semester)</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">Institution</dt>
+                <dd class="fact-value">IFET College of Engineering</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">Location</dt>
+                <dd class="fact-value">Tamil Nadu, India</dd>
+              </div>
+              <div class="fact-row">
+                <dt class="fact-label">Focus Areas</dt>
+                <dd class="fact-value">Software Development &middot; AI / ML &middot; Full Stack</dd>
+              </div>
+              <div id="aboutResumeRow" class="fact-row" hidden>
+                <dt class="fact-label">Curriculum Vitae</dt>
+                <dd id="aboutResumeSlot" class="fact-value"></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="skills" class="section section-divider reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Core Competencies</p>
+            <h2 class="section-title">Technical Skills &amp; Interests</h2>
+            <p class="section-subtitle">
+              Core languages, tools, soft skills, and engineering domains. Project-specific libraries and frameworks are listed inside each project’s technical breakdown.
+            </p>
+          </div>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="16 18 22 12 16 6"></polyline>
+                <polyline points="8 6 2 12 8 18"></polyline>
+              </svg>
+              <h3 class="skill-card-title">Programming Languages</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">C</span>
+              <span class="skill-chip">C++</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">SQL</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="3" y1="9" x2="21" y2="9"></line>
+              </svg>
+              <h3 class="skill-card-title">Web Technologies</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">HTML</span>
+              <span class="skill-chip">CSS</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+              </svg>
+              <h3 class="skill-card-title">Tools</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Git</span>
+              <span class="skill-chip">GitHub</span>
+              <span class="skill-chip">Microsoft Excel</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <h3 class="skill-card-title">Soft Skills</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Problem-solving</span>
+              <span class="skill-chip">Teamwork</span>
+              <span class="skill-chip">Communication</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-card-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+              <h3 class="skill-card-title">Areas of Interest</h3>
+            </div>
+            <div class="skill-chips">
+              <span class="skill-chip">Software Development</span>
+              <span class="skill-chip">Artificial Intelligence</span>
+              <span class="skill-chip">Machine Learning</span>
+              <span class="skill-chip">Full Stack Development</span>
+              <span class="skill-chip">Emerging Technologies</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="section section-divider reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Industry Experience</p>
+            <h2 class="section-title">Internship</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <h3 class="timeline-role">Intern</h3>
+              <span class="timeline-duration">06 October 2025 – 09 January 2026</span>
+            </div>
+            <p class="timeline-org">Vulture Lines Management Wings Private Limited (LinesOfTech)</p>
+            <ul class="bullet-list">
+              <li>Worked on designing, developing, and maintaining software applications.</li>
+              <li>Helped resolve technical problems.</li>
+              <li>Contributed to improving software functionality.</li>
+              <li>Applied software engineering principles.</li>
+            </ul>
+            <div id="internshipCertificateSlot" class="timeline-actions"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section section-divider reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Verified Learning</p>
+            <h2 class="section-title">Certifications</h2>
+            <p class="section-subtitle">
+              Completed courses and diplomas grouped by issuing organization, with attached certificate PDFs.
+            </p>
+          </div>
+        </div>
+
+        <div id="certificationsGallery"></div>
+      </div>
+    </section>
+
+    <!-- Achievements & Hackathons Section -->
+    <section id="achievements" class="section section-divider reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Competitions &amp; Recognition</p>
+            <h2 class="section-title">Achievements &amp; Hackathons</h2>
+          </div>
+        </div>
+
+        <div class="achievements-grid">
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </span>
+            <div>
+              <h3 class="achievement-title">Certificate of Merit — HackElite 2026</h3>
+              <p class="achievement-meta">SRM Institute of Science and Technology</p>
+            </div>
+          </article>
+
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </span>
+            <div>
+              <h3 class="achievement-title">HackElite 2026 Grand Finale</h3>
+              <p class="achievement-meta">Participated in the HackElite 2026 grand finale</p>
+            </div>
+          </article>
+
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </span>
+            <div>
+              <h3 class="achievement-title">Smart India Hackathon 2025</h3>
+              <p class="achievement-meta">Team TechBloom</p>
+            </div>
+          </article>
+
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </span>
+            <div>
+              <h3 class="achievement-title">HackTronix 2.0 (24-Hour Hackathon)</h3>
+              <p class="achievement-meta">Sairam Engineering College</p>
+            </div>
+          </article>
+
+          <article class="achievement-card">
+            <span class="achievement-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </span>
+            <div>
+              <h3 class="achievement-title">Tech Sangamam 2026 (24-Hour Hackathon)</h3>
+              <p class="achievement-meta">SIMATS Engineering</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section section-divider reveal">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Academic Qualification</p>
+            <h2 class="section-title">Education</h2>
+          </div>
+        </div>
+
+        <article class="education-card">
+          <div>
+            <h3 class="education-degree">Bachelor of Engineering, Computer Science and Engineering</h3>
+            <p class="education-college">IFET College of Engineering, Tamil Nadu, India</p>
+          </div>
+          <span class="education-stage">Third Year &middot; Fifth Semester</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-divider reveal">
+      <div class="container">
+        <div class="contact-panel">
+          <div>
+            <p class="section-kicker">Get in Touch</p>
+            <h2 class="section-title">Open to Internships &amp; Placement Opportunities</h2>
+            <p class="contact-lead">
+              If you are hiring for software engineering, AI/ML, or full-stack internships and entry-level roles, feel free to reach out directly via email, phone, or LinkedIn.
+            </p>
+          </div>
+
+          <div class="contact-methods">
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+                <div>
+                  <span class="contact-row-label">Email</span>
+                  <span class="contact-row-value">logeshwar.cse@ifet.ac.in</span>
+                </div>
+              </div>
+              <div class="contact-row-actions">
+                <span id="copyFeedback" class="copy-feedback" aria-live="polite"></span>
+                <button type="button" id="copyEmailBtn" class="btn btn-secondary btn-sm">Copy</button>
+                <a href="mailto:logeshwar.cse@ifet.ac.in" class="btn btn-primary btn-sm">Email Me</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                </svg>
+                <div>
+                  <span class="contact-row-label">Phone</span>
+                  <span class="contact-row-value">+91 9865654320</span>
+                </div>
+              </div>
+              <div class="contact-row-actions">
+                <a href="tel:+919865654320" class="btn btn-secondary btn-sm">Call</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div class="contact-row-info">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                  <rect x="2" y="9" width="4" height="12"></rect>
+                  <circle cx="4" cy="4" r="2"></circle>
+                </svg>
+                <div>
+                  <span class="contact-row-label">Profiles</span>
+                  <span class="contact-row-value">LinkedIn &amp; GitHub</span>
+                </div>
+              </div>
+              <div class="contact-row-actions">
+                <a href="https://www.linkedin.com/in/logeshwar-k-loki" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn</a>
+                <a href="https://github.com/logeshwar-loki" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Logeshwar K &middot; Tamil Nadu, India</p>
+      <nav class="footer-links" aria-label="Footer navigation">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#internship">Internship</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="backToTopBtn" class="back-to-top" aria-label="Back to top">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Accessible Project Detail Modal -->
+  <div id="projectModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalProjectTitle" aria-hidden="true">
+    <div class="modal-dialog" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <h2 id="modalProjectTitle" class="modal-title"></h2>
+          <p id="modalProjectTagline" class="modal-tagline"></p>
+        </div>
+        <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Close project details">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div id="modalBody" class="modal-body"></div>
+
+      <div class="modal-footer">
+        <button type="button" id="modalPrevBtn" class="btn btn-secondary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          <span>Previous Project</span>
+        </button>
+        <button type="button" id="modalNextBtn" class="btn btn-secondary btn-sm">
+          <span>Next Project</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Accessible Certificate & Resume PDF Viewer Modal -->
+  <div id="pdfModalBackdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pdfModalTitle" aria-hidden="true">
+    <div class="modal-dialog pdf-modal-dialog" tabindex="-1">
+      <div class="modal-header">
+        <div>
+          <h2 id="pdfModalTitle" class="modal-title"></h2>
+          <p id="pdfModalSubtitle" class="modal-tagline"></p>
+        </div>
+        <button type="button" id="pdfModalCloseBtn" class="icon-btn" aria-label="Close document preview">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <div class="pdf-toolbar">
+        <span id="pdfPageInfo">Loading PDF...</span>
+        <div class="pdf-toolbar-controls" aria-label="PDF zoom controls">
+          <button type="button" id="pdfZoomOutBtn" class="pdf-zoom-btn" aria-label="Zoom out">-</button>
+          <span id="pdfZoomLabel" class="pdf-zoom-label">100%</span>
+          <button type="button" id="pdfZoomInBtn" class="pdf-zoom-btn" aria-label="Zoom in">+</button>
+          <button type="button" id="pdfZoomResetBtn" class="pdf-zoom-btn">Fit</button>
+        </div>
+      </div>
+
+      <div id="pdfModalBody" class="pdf-modal-body">
+        <div id="pdfStatusBox" class="pdf-status-box">
+          <span>Rendering document preview...</span>
+        </div>
+        <div id="pdfCanvasStack" class="pdf-canvas-stack"></div>
+      </div>
+
+      <div class="modal-footer">
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center;">
+          <a id="pdfOpenTabLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+              <polyline points="15 3 21 3 21 9"></polyline>
+              <line x1="10" y1="14" x2="21" y2="3"></line>
+            </svg>
+            <span>Open in New Tab</span>
+          </a>
+          <a id="pdfVerifyLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm" hidden>
+            <span>Verify on Credly</span>
+          </a>
+        </div>
+        <a id="pdfDownloadLink" href="#" download class="btn btn-primary btn-sm">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+          <span>Download PDF</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /* =========================================================================
+       PORTFOLIO CONFIGURATION
+       ========================================================================= */
+    const CONFIG = {
+      // 1. Hosted Resume PDF path. Leave "" to show "Resume coming soon".
+      RESUME_URL: "/assets/aistudio/Resume_logeshwar_K_755cdeb2.pdf",
+
+      // 2. Profile photo path or Base64 Data URI. Leave "" for placeholder.
+      PROFILE_PHOTO_URL: "/assets/aistudio/Professional_Navy_Suit_Portrait_556d0a86.png",
+
+      // 3. Confirmed personal roles to replace placeholders in SylvaSense and SwipeLearn.
+      SYLVASENSE_CONFIRMED_ROLE: "",
+      SWIPELEARN_CONFIRMED_ROLE: "",
+      SWIPELEARN_STATUS_BADGE: "Academic Project",
+
+      // 4. Verified PDF paths for Internship & Certificates.
+      INTERNSHIP_CERTIFICATE_PDF: "/assets/aistudio/internship_3a64102a.pdf",
+      CERTIFICATES_PDF: {
+        cisco_modern_ai: "/assets/aistudio/Introduction_to_Modern_AI_certificate_logeshwar444-gmail-com_fb6cc408-6f72-488f-b446-6106dc3a5ca9_7e319837.pdf",
+        cisco_apply_ai: "/assets/aistudio/Apply_AI-_Analyze_Customer_Reviews_certificate_logeshwar444-gmail-com_935f9cf4-b159-46ba-ba2f-8092f124bd53_8c5ffcfa.pdf",
+        cisco_cyber_threat: "/assets/aistudio/Cyber_Threat_Management_certificate_logeshwar444-gmail-com_bc4791c2-0a6a-4bab-9e7a-f0a24d93ad13_03078b27.pdf",
+        cisco_ccna_networks: "/assets/aistudio/CCNA-_Introduction_to_Networks_certificate_logeshwar444-gmail-com_a89f0fd4-d3a2-4bde-82b2-ec2b9e8e69a8_a243f575.pdf",
+        ibm_getting_started_ai: "/assets/aistudio/IBMDesign20261215-21-vs8z6i_462896b9.pdf",
+        srm_dca: "/assets/aistudio/Diploma_in_Computer_Application__MS_Office___Python_Programming__be426603.pdf",
+        srm_c_cpp: "/assets/aistudio/Programming_in_C__C___6381b6c0.pdf"
+      },
+
+      // 5. Optional verified project links (GitHub/Live buttons stay hidden when "").
+      PROJECT_ASSETS: {
+        sylvasense: { githubUrl: "", liveUrl: "" },
+        swipelearn: { githubUrl: "", liveUrl: "" },
+        civisense: { githubUrl: "", liveUrl: "" },
+        krishisakhi: { githubUrl: "", liveUrl: "" },
+        watertank: { githubUrl: "", liveUrl: "" }
+      }
+    };
+
+    /* =========================================================================
+       PORTFOLIO DATA
+       ========================================================================= */
+    const PROJECTS = [
+      {
+        id: "sylvasense",
+        title: "SylvaSense",
+        subtitle: "AI-Powered Forest Intelligence & Carbon Monitoring Platform",
+        tagline: "See the Forest. Measure the Carbon. Protect the Future.",
+        badge: "Concept & Technical Design",
+        badgeClass: "status-concept",
+        filters: ["ai-ml", "web"],
+        domainTags: ["AI", "Machine Learning", "Remote Sensing", "Geospatial Technology", "Environmental Sustainability"],
+        cardSummary: "Geospatial forest monitoring platform design combining multispectral, SAR, and LiDAR data for canopy, biomass, and carbon assessment.",
+        topTech: ["Python", "TypeScript", "React.js", "MapLibre GL JS", "FastAPI"],
+        meta: {
+          problemRef: "ORION-PS-03 — Automated Tree Enumeration and Aboveground Biomass Estimation from Multi-Spectral and SAR Satellite Imagery",
+          domainCategory: "AI, Machine Learning, Remote Sensing, Geospatial Technology, Environmental Sustainability"
+        },
+        accuracyNotice: "Concept & Technical Design Notice: This entry presents the platform architecture and technical design. Satellite data pipelines, AI models, carbon calculations, and reporting modules are proposed components and are not claimed as operational.",
+        overview: "An AI-powered geospatial forest intelligence platform designed to monitor forest regions, analyze canopy structure, estimate aboveground biomass (AGB), and assess forest carbon using satellite imagery and remote sensing. It combines multispectral optical imagery, SAR, LiDAR-derived structural information, computer vision, and machine learning to make forest monitoring more scalable.",
+        problemStatement: "Traditional forest inventory relies on field surveys and manual measurement, which are slow, expensive, and hard to repeat across large or inaccessible regions. Satellite data gives large-scale coverage, but no single source captures forest structure, canopy, biomass, and carbon on its own.",
+        proposedSolution: "Fuse optical, SAR, and LiDAR-derived data into one platform where users select a forest region, process geospatial datasets, analyze canopy, estimate biomass and carbon, and view historical change on an interactive GIS dashboard.",
+        features: [
+          "Forest Search & Area of Interest selection (map polygon)",
+          "AI-based canopy detection & Forest Fingerprinting (unique IDs for detected canopy objects)",
+          "Multimodal data fusion (Sentinel-1 SAR, Sentinel-2, GEDI/LiDAR)",
+          "Biomass estimation (ML) & Carbon / CO2-equivalent estimation",
+          "Forest change detection & Confidence and uncertainty display",
+          "Digital Forest Twin & interactive GIS dashboard",
+          "Report export (PDF, CSV, GeoJSON)"
+        ],
+        workflow: [
+          "Forest Search",
+          "Area of Interest Selection",
+          "Satellite Data Collection",
+          "Data Preprocessing",
+          "Multimodal Data Fusion",
+          "AI Canopy Analysis",
+          "Biomass Estimation",
+          "Carbon Estimation",
+          "Change Detection",
+          "GIS Dashboard",
+          "Report Generation"
+        ],
+        techGroups: [
+          { label: "Languages & Frontend", items: ["Python", "JavaScript", "TypeScript", "React.js", "HTML", "CSS", "MapLibre GL JS"] },
+          { label: "Backend & APIs", items: ["FastAPI", "REST API"] },
+          { label: "AI & Computer Vision", items: ["YOLOv8-Seg", "DeepForest-compatible segmentation", "Random Forest", "XGBoost", "Scikit-learn", "PyTorch"] },
+          { label: "Geospatial & Satellite Data", items: ["Google Earth Engine", "GDAL", "Rasterio", "GeoPandas", "GeoJSON", "Sentinel-1", "Sentinel-2", "GEDI", "ICESat-2"] },
+          { label: "Database & Tooling", items: ["PostgreSQL", "PostGIS", "VS Code", "Git", "GitHub", "Docker"] }
+        ],
+        rolePlaceholderKey: "SYLVASENSE_CONFIRMED_ROLE",
+        rolePlaceholderText: "[PLACEHOLDER: Add your confirmed personal contribution for SylvaSense in CONFIG.SYLVASENSE_CONFIRMED_ROLE]",
+        intendedImpact: [
+          "Scalable forest monitoring across large or remote regions",
+          "Biomass and carbon assessment support",
+          "Identification of potential deforestation and canopy change",
+          "Data-driven conservation by combining multiple remote-sensing sources"
+        ],
+        thumbGradient: "linear-gradient(135deg, #0D2229 0%, #0E2F2C 52%, #0B1220 100%)"
+      },
+      {
+        id: "swipelearn",
+        title: "SwipeLearn",
+        subtitle: "AI-Powered Micro-Learning via Interactive Reels",
+        tagline: "Replace Endless Scrolling with Endless Learning. Every Swipe Is a Step Towards Knowledge.",
+        badge: CONFIG.SWIPELEARN_STATUS_BADGE || "Academic Project",
+        badgeClass: "status-academic",
+        badgeNote: "Status to be confirmed in CONFIG",
+        filters: ["ai-ml", "web"],
+        domainTags: ["AI", "Education Technology", "Web Development"],
+        cardSummary: "Educational web application converting uploaded PDFs and notes into swipeable learning cards, voice narration, quizzes, and mini-games.",
+        topTech: ["Next.js", "React.js", "FastAPI", "Google Gemini API", "Firebase"],
+        meta: {
+          type: "AI-powered educational web application",
+          targetUsers: "School students, college students, competitive exam aspirants, learners",
+          domainCategory: "AI, Education Technology, Web Development"
+        },
+        overview: "Students upload study material (PDFs, presentations, lecture notes). Google Gemini analyzes the content, extracts key concepts, and turns them into concise learning cards in a vertical swipe interface, with AI explanations, visual highlights, voice narration, quizzes, mini-games, and progress tracking.",
+        problemStatement: "Long PDFs, textbooks, and slides are hard to stay focused on and remember. Students are used to short-form swipe content, but most such platforms focus on entertainment rather than structured learning.",
+        proposedSolution: "Convert uploaded material into AI-generated learning reels so students explore concepts through swipeable cards, listen to explanations, take quizzes, and play educational mini-games.",
+        features: [
+          "Firebase Authentication & responsive interface",
+          "AI PDF analysis & AI learning reels with visual highlights",
+          "Vertical swipe navigation & voice narration",
+          "AI quiz generation & educational mini-games",
+          "Gamification (XP, badges, streaks) & progress tracking"
+        ],
+        workflow: [
+          "Student Login",
+          "Upload PDF",
+          "Extract Text",
+          "Gemini AI Analysis",
+          "Generate Learning Reels",
+          "Swipeable Cards",
+          "Voice Narration",
+          "Quiz Generation",
+          "Mini-Game",
+          "XP & Progress Tracking"
+        ],
+        techGroups: [
+          { label: "Frontend & Interaction", items: ["Next.js", "React.js", "Tailwind CSS", "Framer Motion", "React Swipeable", "React DnD"] },
+          { label: "Backend & AI Processing", items: ["FastAPI", "Python", "Google Gemini API", "PyMuPDF", "gTTS"] },
+          { label: "Cloud & Auth", items: ["Firebase Firestore", "Firebase Storage", "Firebase Authentication"] }
+        ],
+        contributionAreasToConfirm: [
+          "Project concept and problem identification",
+          "Planning and feature design",
+          "UI/UX planning and interface development",
+          "Frontend with React.js and Next.js",
+          "AI integration and content generation",
+          "Interactive learning components",
+          "Testing and improvement"
+        ],
+        intendedImpact: [
+          "More engaging study material for learners",
+          "Consistent interactive micro-learning revision",
+          "Gamified education turning short-form scrolling habits into productive study"
+        ],
+        futureEnhancements: [
+          "Personalized AI learning paths",
+          "Multilingual support",
+          "Offline access",
+          "Conversational AI doubt clarification",
+          "Advanced learning analytics",
+          "Collaborative collections & teacher dashboard"
+        ],
+        thumbGradient: "linear-gradient(135deg, #171D35 0%, #102B3A 55%, #0B1220 100%)"
+      },
+      {
+        id: "civisense",
+        title: "CiviSense",
+        subtitle: "AI-Powered Governance Intelligence Platform",
+        tagline: "Turning Isolated Citizen Grievances into Actionable Policy Intelligence.",
+        badge: "Hackathon Project",
+        badgeClass: "status-hackathon",
+        filters: ["ai-ml", "hackathon", "web"],
+        domainTags: ["AI", "NLP", "Smart Governance", "Data Analytics"],
+        cardSummary: "HackElite 2026 platform analyzing citizen complaints via NLP to detect recurring infrastructure issues, score urgency, and match schemes.",
+        topTech: ["BERT", "NLP", "Machine Learning", "Web UI", "Analytics"],
+        meta: {
+          event: "HackElite 2026",
+          team: "CiviTech",
+          role: "Testing & Documentation Lead",
+          domainCategory: "AI, NLP, Smart Governance, Data Analytics"
+        },
+        overview: "A governance intelligence platform that improves how governments understand and respond to citizen grievances by analyzing complaint patterns, identifying recurring infrastructure problems, evaluating impact, and providing policy insights on a dashboard.",
+        problemStatement: "Existing grievance systems treat each complaint as an isolated request. Repeated complaints from the same regions can signal larger infrastructure or governance problems, but traditional systems rarely detect patterns, prioritize by impact, or offer long-term policy insight.",
+        proposedSolution: "An AI/NLP intelligence layer that collects complaints, classifies them, scores impact and urgency, detects recurring issues, matches welfare schemes, and presents actionable insight on a dashboard.",
+        features: [
+          "NLP complaint classification & sentiment analysis",
+          "Pattern detection for recurring regional issues",
+          "Impact scoring engine & urgency detection",
+          "Scheme recommendation engine",
+          "Governance dashboard with heatmaps, reports, analytics & complaint monitoring"
+        ],
+        workflow: [
+          "Citizen Complaint",
+          "Data Collection",
+          "AI/NLP Processing",
+          "Complaint Classification",
+          "Priority Scoring",
+          "Pattern Detection",
+          "Scheme Matching",
+          "Governance Dashboard"
+        ],
+        techGroups: [
+          { label: "AI & NLP", items: ["BERT", "Machine Learning", "NLP Classification", "Sentiment Analysis"] },
+          { label: "Data & Interface", items: ["Web-based UI", "CSV Upload & API Input", "Complaint Database", "Scheme Knowledge Base", "Heatmaps & Analytics Dashboard"] }
+        ],
+        contributions: [
+          "Responsible for project testing and documentation",
+          "Documented the project architecture",
+          "Prepared and organized workflow documentation",
+          "Worked with the multidisciplinary CiviTech team",
+          "Supported development through testing and documentation"
+        ],
+        intendedImpact: [
+          "Data-driven policy and planning",
+          "Spotting repeated infrastructure problems early",
+          "Stronger transparency, accountability, fairer service distribution, and citizen trust"
+        ],
+        futureEnhancements: [
+          "CPGRAMS and municipal platform integration",
+          "Predictive infrastructure failure modelling",
+          "Multilingual and voice-based complaints",
+          "AI-assisted budget and workforce allocation",
+          "Dedicated mobile application"
+        ],
+        thumbGradient: "linear-gradient(135deg, #0D2235 0%, #102A36 55%, #0B1220 100%)"
+      },
+      {
+        id: "krishisakhi",
+        title: "Krishi Sakhi",
+        subtitle: "AI-Powered Personal Farming Assistant",
+        tagline: "Voice-First Malayalam Agricultural Companion for Rural Farmers.",
+        badge: "Hackathon Project",
+        badgeClass: "status-hackathon",
+        filters: ["ai-ml", "hackathon"],
+        domainTags: ["AI", "Agriculture", "Voice Technology", "Rural Development"],
+        cardSummary: "Smart India Hackathon 2025 voice-first farming assistant in Malayalam delivering crop guidance, weather alerts, and activity logging.",
+        topTech: ["React Native", "Python", "Flask/FastAPI", "Malayalam NLP", "FAISS"],
+        meta: {
+          event: "Smart India Hackathon 2025",
+          team: "TechBloom (Team ID: 95716)",
+          problemRef: "Problem Statement ID: 25074 (Category: Software)",
+          role: "Frontend / AI & Voice Engineering",
+          domainCategory: "AI, Agriculture, Voice Technology, Rural Development"
+        },
+        overview: "A voice-first AI farming assistant for farmers in Kerala. Farmers interact in Malayalam voice instead of complicated text interfaces to record activities, get personalized advice, receive proactive weather alerts, and access agricultural information.",
+        problemStatement: "Rural farmers struggle to access reliable agricultural information, use complex apps, and get timely weather and crop updates. Language barriers, poor connectivity, and generic advice limit existing tools.",
+        proposedSolution: "A personalized digital farming companion with Malayalam voice support, AI advisory, offline-first functionality, and localized agricultural knowledge.",
+        features: [
+          "Voice-First Agri-GPT in Malayalam",
+          "Proactive Crop Guardian (weather alerts, pest warnings, task reminders)",
+          "Intelligent voice-based Activity Logger",
+          "Community Pest Radar",
+          "Offline-first design for unstable 2G/4G & advice personalized by crop, location, and activity"
+        ],
+        workflow: [
+          "Farmer Voice Input",
+          "Speech-to-Text",
+          "Malayalam Language Processing",
+          "AI Engine",
+          "Agricultural Knowledge Base",
+          "Personalized Advice",
+          "Voice Response"
+        ],
+        techGroups: [
+          { label: "Frontend & Mobile", items: ["React Native", "HTML", "JavaScript"] },
+          { label: "Backend & AI", items: ["Python", "Flask/FastAPI", "Sentence Transformers", "RASA / Custom NLP", "Malayalam NLP", "Speech-to-Text", "Text-to-Speech", "FAISS", "Gemma / GPT"] },
+          { label: "Data & External APIs", items: ["PostgreSQL", "SQLite", "IMD Weather API", "e-NAM", "AgriMart"] },
+          { label: "Deployment", items: ["Docker", "Vercel", "Render", "AWS EC2"] }
+        ],
+        contributions: [
+          "Built farmer-facing application interface",
+          "Designed AI and voice interaction workflows",
+          "Worked on Malayalam voice input/output concepts",
+          "Implemented backend integration using Python and Flask",
+          "Developed farmer profile and advisory workflows"
+        ],
+        intendedImpact: [
+          "Better access to reliable agricultural information in a native language",
+          "Timely weather and crop alerts for proactive decisions",
+          "Sustainable practices and digital inclusion for rural farmers"
+        ],
+        futureEnhancements: [
+          "Improved offline voice interaction",
+          "Advanced crop disease detection",
+          "Support for additional regional languages",
+          "Broader agricultural service integrations & expansion to more communities"
+        ],
+        thumbGradient: "linear-gradient(135deg, #0C251F 0%, #143129 52%, #0B1220 100%)"
+      },
+      {
+        id: "watertank",
+        title: "Smart Water Tank Level Monitoring & Automation System",
+        subtitle: "Arduino & Ultrasonic Sensor Pump Control Prototype",
+        tagline: "Automated Non-Contact Water Level Control Using Threshold Logic.",
+        badge: "Working Prototype",
+        badgeClass: "status-prototype",
+        filters: ["iot"],
+        domainTags: ["IoT", "Embedded Systems", "Automation", "Smart Water Management"],
+        cardSummary: "Working Arduino UNO + HC-SR04 ultrasonic hardware prototype that automatically switches a water pump ON at low level and OFF when full.",
+        topTech: ["Arduino UNO R3", "Embedded C", "HC-SR04", "Relay Module", "Serial Monitor"],
+        meta: {
+          type: "Hardware and embedded systems prototype",
+          domainCategory: "IoT, Embedded Systems, Automation, Smart Water Management"
+        },
+        overview: "An Arduino UNO reads an HC-SR04 ultrasonic sensor to measure the distance to the water surface and drives a water pump through a relay module using predefined low and high thresholds. The pump turns ON at low level and OFF when the tank is full.",
+        problemStatement: "Manual pump switching causes overflow, electricity waste, unnecessary motor running, and inconvenience.",
+        proposedSolution: "A low-cost automated prototype that continuously monitors water level and controls the pump automatically using threshold logic.",
+        features: [
+          "Automatic water-level detection & non-contact ultrasonic measurement",
+          "Automatic motor control & overflow prevention",
+          "Closed-loop monitoring with threshold delays to reduce frequent switching",
+          "Cost-effective hardware prototype"
+        ],
+        workingPrincipleSteps: [
+          "Ultrasonic sensor measures distance to the water surface",
+          "Sensor sends reading to the Arduino UNO",
+          "Arduino compares reading against predefined low and high thresholds",
+          "When level is low, Arduino activates the relay module",
+          "Relay switches the water pump ON",
+          "When water reaches the maximum threshold, Arduino deactivates the relay",
+          "Relay switches the water pump OFF"
+        ],
+        prototypeTesting: [
+          { title: "Tank Filling: Motor ON", desc: "Demonstrated when measured water level is below the minimum threshold." },
+          { title: "Tank Full: Motor OFF", desc: "Demonstrated when measured water level reaches the maximum threshold." }
+        ],
+        techGroups: [
+          { label: "Hardware Components (Built Prototype)", items: ["Arduino UNO R3 (ATmega328P)", "HC-SR04 Ultrasonic Sensor", "2-Channel Relay Module", "DC Submersible Pump (6V-12V)", "Power Supply (5V Arduino, 6-12V Motor)", "Jumper Wires", "Breadboard"] },
+          { label: "Software & Firmware", items: ["Arduino IDE (1.8.x / 2.x)", "Embedded C / Arduino Programming", "Ultrasonic Sensor Library", "Serial Monitor"] }
+        ],
+        intendedImpact: [
+          "Less water waste & prevention of tank overflow",
+          "Lower electricity usage & no needless continuous motor running",
+          "Reduced manual intervention & support for water conservation"
+        ],
+        futureEnhancementsNote: "Note: Wi-Fi, cloud monitoring, and mobile app integration are planned future enhancements only and are NOT implemented in the current built prototype (Arduino + ultrasonic sensor + relay).",
+        futureEnhancements: [
+          "IoT remote monitoring",
+          "Mobile application interface",
+          "Real-time alerts",
+          "Cloud data logging",
+          "On-device LCD display",
+          "Usage analytics"
+        ],
+        thumbGradient: "linear-gradient(135deg, #0D202F 0%, #0E2B3D 55%, #0B1220 100%)"
+      }
+    ];
+
+    const CERT_GROUPS = [
+      {
+        issuer: "Cisco Networking Academy",
+        gridClass: "cert-grid",
+        items: [
+          {
+            key: "cisco_modern_ai",
+            title: "Introduction to Modern AI",
+            meta: "Completed 28 Jun 2026 · Offered via IFET College of Engineering · Cert ID: fb6cc408-6f72-488f-b446-6106dc3a5ca9"
+          },
+          {
+            key: "cisco_apply_ai",
+            title: "Apply AI: Analyze Customer Reviews",
+            meta: "Completed 28 Jun 2026 · Offered via IFET College of Engineering · Cert ID: 935f9cf4-b159-46ba-ba2f-8092f124bd53"
+          },
+          {
+            key: "cisco_cyber_threat",
+            title: "Cyber Threat Management",
+            meta: "Completed 28 Jun 2026 · Offered via IFET College of Engineering · Cert ID: bc4791c2-0a6a-4bab-9e7a-f0a24d93ad13"
+          },
+          {
+            key: "cisco_ccna_networks",
+            title: "CCNA: Introduction to Networks",
+            meta: "Completed 19 Aug 2025 · Offered via IFET College of Engineering · Cisco Networking Academy"
+          }
+        ]
+      },
+      {
+        issuer: "IBM SkillsBuild",
+        gridClass: "cert-grid cert-grid-two",
+        items: [
+          {
+            key: "ibm_getting_started_ai",
+            title: "Getting Started with Artificial Intelligence",
+            meta: "Issued 20 Feb 2026 · Issued by IBM SkillsBuild · Credly Verified",
+            verifyUrl: "https://www.credly.com/badges/fbf9d9f0-e65b-4193-90ff-3db3242d79b7"
+          }
+        ]
+      },
+      {
+        issuer: "SRM Infotech",
+        gridClass: "cert-grid cert-grid-two",
+        items: [
+          {
+            key: "srm_dca",
+            title: "Diploma in Computer Application (MS Office + Python Programming)",
+            meta: "Grade: A · 6 Months (16 Jul 2024 – 15 Jan 2025) · Issued 04 Feb 2025 · Cert No: 02825"
+          },
+          {
+            key: "srm_c_cpp",
+            title: "Programming in C, C++ (Certificate of Merit)",
+            meta: "Grade: A · 3 Months (16 Jul 2025 – 15 Oct 2025) · Issued 04 Nov 2025 · Cert No: 03500"
+          }
+        ]
+      }
+    ];
+
+    /* =========================================================================
+       SVG THUMBNAILS & STATUS ICONS
+       ========================================================================= */
+    function getStatusIconSvg(badgeClass) {
+      if (badgeClass === "status-prototype") {
+        return '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>';
+      }
+      if (badgeClass === "status-hackathon") {
+        return '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>';
+      }
+      if (badgeClass === "status-academic") {
+        return '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>';
+      }
+      return '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="12 2 2 7 12 12 22 7 12 2"></polygon><polyline points="2 17 12 22 22 17"></polyline></svg>';
+    }
+
+    function getProjectVisual(projectId) {
+      switch (projectId) {
+        case "sylvasense":
+          return {
+            icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>',
+            bgSvg: '<svg class="project-thumb-svg" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true"><path d="M0 135 Q90 95 180 120 T360 90 L400 105 L400 180 L0 180 Z" fill="rgba(16,185,129,0.12)"/><polygon points="190,44 265,62 248,118 175,102" fill="rgba(34,211,238,0.08)" stroke="rgba(16,185,129,0.45)" stroke-width="1.5" stroke-dasharray="4 4"/><circle cx="290" cy="48" r="24" fill="none" stroke="rgba(20,184,166,0.28)" stroke-width="1"/><circle cx="290" cy="48" r="42" fill="none" stroke="rgba(20,184,166,0.14)" stroke-width="1"/></svg>'
+          };
+        case "swipelearn":
+          return {
+            icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22D3EE" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2"></rect><line x1="10" y1="18" x2="14" y2="18"></line></svg>',
+            bgSvg: '<svg class="project-thumb-svg" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true"><rect x="200" y="24" width="110" height="132" rx="10" fill="rgba(148,163,184,0.06)" stroke="rgba(148,163,184,0.2)"/><rect x="220" y="34" width="110" height="132" rx="10" fill="rgba(34,211,238,0.08)" stroke="rgba(34,211,238,0.35)"/><line x1="238" y1="68" x2="310" y2="68" stroke="rgba(241,245,249,0.3)" stroke-width="3" stroke-linecap="round"/><line x1="238" y1="84" x2="294" y2="84" stroke="rgba(148,163,184,0.3)" stroke-width="2" stroke-linecap="round"/><line x1="238" y1="98" x2="280" y2="98" stroke="rgba(148,163,184,0.2)" stroke-width="2" stroke-linecap="round"/></svg>'
+          };
+        case "civisense":
+          return {
+            icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#67E8F9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"></line><line x1="12" y1="20" x2="12" y2="4"></line><line x1="6" y1="20" x2="6" y2="14"></line></svg>',
+            bgSvg: '<svg class="project-thumb-svg" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true"><circle cx="240" cy="86" r="52" fill="rgba(34,211,238,0.08)"/><circle cx="305" cy="64" r="36" fill="rgba(16,185,129,0.1)"/><line x1="165" y1="136" x2="355" y2="136" stroke="rgba(148,163,184,0.2)"/><rect x="190" y="96" width="22" height="40" rx="3" fill="rgba(34,211,238,0.28)"/><rect x="226" y="72" width="22" height="64" rx="3" fill="rgba(20,184,166,0.34)"/><rect x="262" y="54" width="22" height="82" rx="3" fill="rgba(16,185,129,0.42)"/><rect x="298" y="84" width="22" height="52" rx="3" fill="rgba(34,211,238,0.24)"/></svg>'
+          };
+        case "krishisakhi":
+          return {
+            icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#10B981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"></path><path d="M19 10v2a7 7 0 0 1-14 0v-2"></path><line x1="12" y1="19" x2="12" y2="23"></line><line x1="8" y1="23" x2="16" y2="23"></line></svg>',
+            bgSvg: '<svg class="project-thumb-svg" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true"><path d="M150 94 Q175 62 200 94 T250 94 T300 94 T350 94" fill="none" stroke="rgba(16,185,129,0.45)" stroke-width="2"/><path d="M170 94 Q195 44 220 94 T270 94 T320 94" fill="none" stroke="rgba(34,211,238,0.25)" stroke-width="1.5"/><path d="M275 130 C275 95 310 75 340 75 C340 105 315 130 275 130 Z" fill="rgba(16,185,129,0.16)" stroke="rgba(16,185,129,0.38)"/></svg>'
+          };
+        default:
+          return {
+            icon: '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#14B8A6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"></path></svg>',
+            bgSvg: '<svg class="project-thumb-svg" viewBox="0 0 400 180" preserveAspectRatio="none" aria-hidden="true"><rect x="215" y="42" width="110" height="106" rx="8" fill="rgba(11,18,32,0.55)" stroke="rgba(148,163,184,0.3)" stroke-width="1.5"/><path d="M217 96 Q244 88 270 96 T323 96 L323 146 L217 146 Z" fill="rgba(20,184,166,0.32)"/><path d="M252 28 Q270 38 288 28" fill="none" stroke="rgba(34,211,238,0.45)" stroke-width="1.5"/><path d="M244 20 Q270 34 296 20" fill="none" stroke="rgba(34,211,238,0.25)" stroke-width="1.5"/></svg>'
+          };
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    /* =========================================================================
+       INIT CONFIG ASSETS (HERO PHOTO, RESUME BUTTON, CERTS)
+       ========================================================================= */
+    function initProfilePhoto() {
+      const frame = document.getElementById("profilePhotoFrame");
+      if (!frame) return;
+      if (CONFIG.PROFILE_PHOTO_URL && CONFIG.PROFILE_PHOTO_URL.trim() !== "") {
+        frame.classList.add("has-photo");
+        frame.innerHTML = `<img src="${escapeHtml(CONFIG.PROFILE_PHOTO_URL.trim())}" alt="Logeshwar K profile photo" />`;
+      }
+    }
+
+    function initResumeButton() {
+      const slot = document.getElementById("resumeActionSlot");
+      const aboutRow = document.getElementById("aboutResumeRow");
+      const aboutSlot = document.getElementById("aboutResumeSlot");
+      if (!slot) return;
+      const url = (CONFIG.RESUME_URL || "").trim();
+      if (url) {
+        slot.innerHTML = `
+          <a href="${escapeHtml(url)}" download="Logeshwar_K_Resume.pdf" class="btn btn-secondary">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <polyline points="7 10 12 15 17 10"></polyline>
+              <line x1="12" y1="15" x2="12" y2="3"></line>
+            </svg>
+            <span>Download Resume</span>
+          </a>`;
+        if (aboutRow && aboutSlot) {
+          aboutRow.hidden = false;
+          aboutSlot.innerHTML = `
+            <button
+              type="button"
+              class="btn btn-secondary btn-sm"
+              style="margin-top: 6px;"
+              data-open-pdf="${escapeHtml(url)}"
+              data-pdf-title="Resume — Logeshwar K"
+              data-pdf-subtitle="B.E. Computer Science and Engineering · IFET College of Engineering"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+              </svg>
+              <span>View Resume (PDF)</span>
+            </button>`;
+        }
+      } else {
+        slot.innerHTML = `
+          <button type="button" class="btn btn-secondary" disabled aria-disabled="true" title="Set CONFIG.RESUME_URL to enable resume link">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+            </svg>
+            <span>Resume coming soon</span>
+          </button>`;
+      }
+    }
+
+    function renderInternshipCertificate() {
+      const slot = document.getElementById("internshipCertificateSlot");
+      if (!slot) return;
+      const pdfUrl = (CONFIG.INTERNSHIP_CERTIFICATE_PDF || "").trim();
+      if (!pdfUrl) {
+        slot.hidden = true;
+        return;
+      }
+
+      slot.innerHTML = `
+        <button
+          type="button"
+          class="btn btn-secondary btn-sm"
+          data-open-pdf="${escapeHtml(pdfUrl)}"
+          data-pdf-title="Internship Certificate"
+          data-pdf-subtitle="Vulture Lines Management Wings Private Limited (LinesOfTech)"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          <span>View Internship Certificate (PDF)</span>
+        </button>
+        <a href="${escapeHtml(pdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+          <span>Open PDF</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            <polyline points="15 3 21 3 21 9"></polyline>
+            <line x1="10" y1="14" x2="21" y2="3"></line>
+          </svg>
+        </a>
+      `;
+    }
+
+    function renderCertifications() {
+      const container = document.getElementById("certificationsGallery");
+      if (!container) return;
+
+      container.innerHTML = CERT_GROUPS.map((group) => {
+        const cardsHtml = group.items.map((cert) => {
+          const pdfUrl = (CONFIG.CERTIFICATES_PDF[cert.key] || "").trim();
+          const verifyAttr = cert.verifyUrl ? ` data-pdf-verify="${escapeHtml(cert.verifyUrl)}"` : "";
+          const verifyLink = cert.verifyUrl
+            ? `<a href="${escapeHtml(cert.verifyUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm"><span>Verify on Credly</span></a>`
+            : "";
+          const actionsHtml = pdfUrl
+            ? `
+              <button
+                type="button"
+                class="btn btn-secondary btn-sm"
+                data-open-pdf="${escapeHtml(pdfUrl)}"
+                data-pdf-title="${escapeHtml(cert.title)}"
+                data-pdf-subtitle="${escapeHtml(group.issuer)}"${verifyAttr}
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                  <polyline points="14 2 14 8 20 8"></polyline>
+                </svg>
+                <span>View Certificate (PDF)</span>
+              </button>
+              <a href="${escapeHtml(pdfUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">
+                <span>Open PDF</span>
+              </a>
+              ${verifyLink}
+            `
+            : `
+              <button type="button" class="btn btn-secondary btn-sm" disabled aria-disabled="true">
+                <span>PDF Pending Verification</span>
+              </button>
+            `;
+
+          return `
+            <article class="cert-card">
+              <div class="cert-card-head">
+                <div class="cert-body">
+                  <span class="cert-issuer">${escapeHtml(group.issuer)}</span>
+                  <h3 class="cert-title">${escapeHtml(cert.title)}</h3>
+                </div>
+                <span class="cert-doc-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                  </svg>
+                </span>
+              </div>
+              <p class="cert-meta-line">${escapeHtml(cert.meta)}</p>
+              <div class="cert-actions">${actionsHtml}</div>
+            </article>
+          `;
+        }).join("");
+
+        return `
+          <div class="cert-group">
+            <h3 class="cert-group-title">${escapeHtml(group.issuer)}</h3>
+            <div class="${group.gridClass}">
+              ${cardsHtml}
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    /* =========================================================================
+       PROJECTS GRID & FILTERING
+       ========================================================================= */
+    let activeFilter = "all";
+    let activeProjectIndex = 0;
+    let lastFocusedTrigger = null;
+
+    function renderProjects() {
+      const grid = document.getElementById("projectsGrid");
+      if (!grid) return;
+
+      grid.innerHTML = PROJECTS.map((project, index) => {
+        const visual = getProjectVisual(project.id);
+        const domainLine = project.domainTags.slice(0, 3).join(" &middot; ");
+        const techHtml = project.topTech.slice(0, 5).map((t) => `<span class="tech-chip">${escapeHtml(t)}</span>`).join("");
+
+        return `
+          <article class="project-card" data-project-id="${escapeHtml(project.id)}" data-filters="${project.filters.join(",")}">
+            <div class="project-thumb" style="background: ${project.thumbGradient};">
+              ${visual.bgSvg}
+              <div class="project-thumb-top">
+                <span class="thumb-icon-box" aria-hidden="true">${visual.icon}</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <p class="project-domain-line">${domainLine}</p>
+              <h3 class="project-title">${escapeHtml(project.title)}</h3>
+              <p class="project-summary">${escapeHtml(project.cardSummary)}</p>
+
+              <span class="status-tag ${project.badgeClass}">
+                ${getStatusIconSvg(project.badgeClass)}
+                <span>${escapeHtml(project.badge)}</span>
+              </span>
+
+              <div class="tech-list" aria-label="Primary technologies">
+                ${techHtml}
+              </div>
+
+              <div class="project-card-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-open-project="${index}">
+                  <span>View details</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <line x1="7" y1="17" x2="17" y2="7"></line>
+                    <polyline points="7 7 17 7 17 17"></polyline>
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join("");
+
+      applyFilter(activeFilter);
+    }
+
+    function applyFilter(filterKey) {
+      activeFilter = filterKey;
+      const cards = document.querySelectorAll(".project-card");
+      cards.forEach((card) => {
+        const filters = (card.getAttribute("data-filters") || "").split(",");
+        const matches = filterKey === "all" || filters.includes(filterKey);
+        card.hidden = !matches;
+      });
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        const isCurrent = btn.getAttribute("data-filter") === filterKey;
+        btn.classList.toggle("is-active", isCurrent);
+        btn.setAttribute("aria-pressed", String(isCurrent));
+      });
+    }
+
+    /* =========================================================================
+       ACCESSIBLE PROJECT MODAL
+       ========================================================================= */
+    const modalBackdrop = document.getElementById("projectModalBackdrop");
+    const modalDialog = modalBackdrop.querySelector(".modal-dialog");
+    const modalTitleEl = document.getElementById("modalProjectTitle");
+    const modalTaglineEl = document.getElementById("modalProjectTagline");
+    const modalBodyEl = document.getElementById("modalBody");
+    const modalCloseBtn = document.getElementById("modalCloseBtn");
+    const modalPrevBtn = document.getElementById("modalPrevBtn");
+    const modalNextBtn = document.getElementById("modalNextBtn");
+
+    function buildModalHtml(project) {
+      const parts = [];
+      const assets = CONFIG.PROJECT_ASSETS[project.id] || { screenshots: [], githubUrl: "", liveUrl: "" };
+
+      // 1. Status + Event/Team/Role & Domain/Category
+      const metaEntries = [];
+      if (project.meta.event) metaEntries.push(`<span class="modal-meta-item"><strong>Event:</strong> ${escapeHtml(project.meta.event)}</span>`);
+      if (project.meta.team) metaEntries.push(`<span class="modal-meta-item"><strong>Team:</strong> ${escapeHtml(project.meta.team)}</span>`);
+      if (project.meta.role) metaEntries.push(`<span class="modal-meta-item"><strong>Role:</strong> ${escapeHtml(project.meta.role)}</span>`);
+      if (project.meta.type) metaEntries.push(`<span class="modal-meta-item"><strong>Type:</strong> ${escapeHtml(project.meta.type)}</span>`);
+      if (project.meta.targetUsers) metaEntries.push(`<span class="modal-meta-item"><strong>Target Users:</strong> ${escapeHtml(project.meta.targetUsers)}</span>`);
+      if (project.meta.problemRef) metaEntries.push(`<span class="modal-meta-item"><strong>Problem Reference:</strong> ${escapeHtml(project.meta.problemRef)}</span>`);
+      metaEntries.push(`<span class="modal-meta-item"><strong>Domain &amp; Category:</strong> ${escapeHtml(project.meta.domainCategory)}</span>`);
+
+      parts.push(`
+        <div class="modal-block">
+          <div>
+            <span class="status-tag ${project.badgeClass}">
+              ${getStatusIconSvg(project.badgeClass)}
+              <span>${escapeHtml(project.badge)}${project.badgeNote ? " &middot; " + escapeHtml(project.badgeNote) : ""}</span>
+            </span>
+          </div>
+          <div class="modal-meta-grid">${metaEntries.join("")}</div>
+        </div>
+      `);
+
+      // Accuracy notice if present
+      if (project.accuracyNotice) {
+        parts.push(`<div class="modal-notice">${escapeHtml(project.accuracyNotice)}</div>`);
+      }
+
+      // 2. Overview
+      parts.push(`
+        <section class="modal-block">
+          <h3 class="modal-block-title">Overview</h3>
+          <p class="modal-prose">${escapeHtml(project.overview)}</p>
+        </section>
+      `);
+
+      // 3. Problem statement & Proposed solution
+      parts.push(`
+        <div class="modal-two-col">
+          <section class="modal-subpanel">
+            <h3 class="modal-block-title">Problem Statement</h3>
+            <p class="modal-prose">${escapeHtml(project.problemStatement)}</p>
+          </section>
+          <section class="modal-subpanel">
+            <h3 class="modal-block-title">Proposed Solution</h3>
+            <p class="modal-prose">${escapeHtml(project.proposedSolution)}</p>
+          </section>
+        </div>
+      `);
+
+      // 4. Key features
+      if (project.features && project.features.length) {
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">Key Features</h3>
+            <ul class="bullet-list">
+              ${project.features.map((f) => `<li>${escapeHtml(f)}</li>`).join("")}
+            </ul>
+          </section>
+        `);
+      }
+
+      // 5. System workflow OR numbered working principle
+      if (project.workflow && project.workflow.length) {
+        const flowHtml = project.workflow.map((step, i) => `
+          <span class="workflow-step">
+            <span class="workflow-num">${String(i + 1).padStart(2, "0")}</span>
+            <span>${escapeHtml(step)}</span>
+          </span>
+          ${i < project.workflow.length - 1 ? '<span class="workflow-arrow" aria-hidden="true">&rarr;</span>' : ""}
+        `).join("");
+
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">System Workflow</h3>
+            <div class="workflow-flow">${flowHtml}</div>
+          </section>
+        `);
+      }
+
+      if (project.workingPrincipleSteps && project.workingPrincipleSteps.length) {
+        const stepsHtml = project.workingPrincipleSteps.map((step, i) => `
+          <div class="numbered-step-card">
+            <span class="numbered-step-badge">${i + 1}</span>
+            <span>${escapeHtml(step)}</span>
+          </div>
+        `).join("");
+
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">Working Principle (Built Prototype)</h3>
+            <div class="numbered-steps">${stepsHtml}</div>
+          </section>
+        `);
+      }
+
+      if (project.prototypeTesting && project.prototypeTesting.length) {
+        const testHtml = project.prototypeTesting.map((c) => `
+          <div class="condition-card">
+            <div class="condition-card-title">${escapeHtml(c.title)}</div>
+            <p class="condition-card-desc">${escapeHtml(c.desc)}</p>
+          </div>
+        `).join("");
+
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">Prototype Testing (Demonstrated Conditions)</h3>
+            <div class="condition-grid">${testHtml}</div>
+          </section>
+        `);
+      }
+
+      // 6. Technology stack (grouped chips)
+      if (project.techGroups && project.techGroups.length) {
+        const groupsHtml = project.techGroups.map((g) => `
+          <div class="stack-group">
+            <span class="stack-group-label">${escapeHtml(g.label)}</span>
+            <div class="tech-list">
+              ${g.items.map((item) => `<span class="tech-chip">${escapeHtml(item)}</span>`).join("")}
+            </div>
+          </div>
+        `).join("");
+
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">Technology Stack</h3>
+            <div class="stack-groups">${groupsHtml}</div>
+          </section>
+        `);
+      }
+
+      // 7. My role and contributions
+      if (project.contributions && project.contributions.length) {
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">My Role &amp; Contributions</h3>
+            <ul class="bullet-list">
+              ${project.contributions.map((c) => `<li>${escapeHtml(c)}</li>`).join("")}
+            </ul>
+          </section>
+        `);
+      } else if (project.contributionAreasToConfirm) {
+        const confirmed = (CONFIG.SWIPELEARN_CONFIRMED_ROLE || "").trim();
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">Contribution Areas (To Be Confirmed)</h3>
+            ${confirmed
+              ? `<p class="modal-prose">${escapeHtml(confirmed)}</p>`
+              : `<div class="modal-notice">[Confirm which of these I personally built — update CONFIG.SWIPELEARN_CONFIRMED_ROLE]</div>`
+            }
+            <ul class="bullet-list">
+              ${project.contributionAreasToConfirm.map((c) => `<li>${escapeHtml(c)}</li>`).join("")}
+            </ul>
+          </section>
+        `);
+      } else if (project.rolePlaceholderKey) {
+        const confirmed = (CONFIG[project.rolePlaceholderKey] || "").trim();
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">My Role &amp; Contributions</h3>
+            ${confirmed
+              ? `<p class="modal-prose">${escapeHtml(confirmed)}</p>`
+              : `<div class="modal-notice">${escapeHtml(project.rolePlaceholderText)}</div>`
+            }
+          </section>
+        `);
+      }
+
+      // 8. Results and impact (intended impact / benefits)
+      if (project.intendedImpact && project.intendedImpact.length) {
+        parts.push(`
+          <section class="modal-block">
+            <h3 class="modal-block-title">${project.id === "watertank" ? "Prototype Benefits &amp; Intended Impact" : "Results &amp; Intended Impact"}</h3>
+            <ul class="bullet-list">
+              ${project.intendedImpact.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+            </ul>
+          </section>
+        `);
+      }
+
+      // 9. Future enhancements (clearly labeled Planned / Not Implemented)
+      if (project.futureEnhancements && project.futureEnhancements.length) {
+        parts.push(`
+          <section class="modal-subpanel modal-subpanel-planned">
+            <h3 class="modal-block-title">Future Enhancements (Planned &middot; Not Yet Implemented)</h3>
+            ${project.futureEnhancementsNote ? `<p class="modal-prose">${escapeHtml(project.futureEnhancementsNote)}</p>` : ""}
+            <ul class="bullet-list">
+              ${project.futureEnhancements.map((item) => `<li>${escapeHtml(item)}</li>`).join("")}
+            </ul>
+          </section>
+        `);
+      }
+
+      // 10. GitHub / Live Demo ONLY if real URLs are provided in CONFIG
+      const gh = (assets.githubUrl || "").trim();
+      const live = (assets.liveUrl || "").trim();
+      if (gh || live) {
+        parts.push(`
+          <section class="modal-block">
+            <div class="hero-actions" style="margin-bottom: 0;">
+              ${gh ? `<a href="${escapeHtml(gh)}" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">View GitHub Repository</a>` : ""}
+              ${live ? `<a href="${escapeHtml(live)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open Live Demo</a>` : ""}
+            </div>
+          </section>
+        `);
+      }
+
+      return parts.join("");
+    }
+
+    function openProjectModal(index, triggerEl) {
+      activeProjectIndex = (index + PROJECTS.length) % PROJECTS.length;
+      if (triggerEl) lastFocusedTrigger = triggerEl;
+
+      const project = PROJECTS[activeProjectIndex];
+      modalTitleEl.textContent = `${project.title} — ${project.subtitle}`;
+      modalTaglineEl.textContent = project.tagline;
+      modalBodyEl.innerHTML = buildModalHtml(project);
+      modalBodyEl.scrollTop = 0;
+
+      modalBackdrop.classList.add("is-open");
+      modalBackdrop.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+
+      modalCloseBtn.focus();
+    }
+
+    function closeProjectModal() {
+      modalBackdrop.classList.remove("is-open");
+      modalBackdrop.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+      if (lastFocusedTrigger && typeof lastFocusedTrigger.focus === "function") {
+        lastFocusedTrigger.focus();
+      }
+    }
+
+    function getFocusableElements(container) {
+      return Array.from(
+        container.querySelectorAll(
+          'a[href], button:not([disabled]), textarea, input, select, [tabindex]:not([tabindex="-1"])'
+        )
+      ).filter((el) => el.offsetParent !== null);
+    }
+
+    /* =========================================================================
+       ACCESSIBLE PDF CERTIFICATE & RESUME VIEWER MODAL (CANVAS + FALLBACK)
+       ========================================================================= */
+    const pdfModalBackdrop = document.getElementById("pdfModalBackdrop");
+    const pdfModalDialog = pdfModalBackdrop.querySelector(".modal-dialog");
+    const pdfModalTitleEl = document.getElementById("pdfModalTitle");
+    const pdfModalSubtitleEl = document.getElementById("pdfModalSubtitle");
+    const pdfModalBody = document.getElementById("pdfModalBody");
+    const pdfStatusBox = document.getElementById("pdfStatusBox");
+    const pdfCanvasStack = document.getElementById("pdfCanvasStack");
+    const pdfPageInfo = document.getElementById("pdfPageInfo");
+    const pdfZoomOutBtn = document.getElementById("pdfZoomOutBtn");
+    const pdfZoomInBtn = document.getElementById("pdfZoomInBtn");
+    const pdfZoomResetBtn = document.getElementById("pdfZoomResetBtn");
+    const pdfZoomLabel = document.getElementById("pdfZoomLabel");
+    const pdfOpenTabLink = document.getElementById("pdfOpenTabLink");
+    const pdfVerifyLink = document.getElementById("pdfVerifyLink");
+    const pdfDownloadLink = document.getElementById("pdfDownloadLink");
+    const pdfModalCloseBtn = document.getElementById("pdfModalCloseBtn");
+
+    let lastPdfTrigger = null;
+    let pdfRenderToken = 0;
+    let currentPdfDoc = null;
+    let currentPdfZoom = 1;
+    let pdfLibPromise = null;
+
+    async function ensurePdfJs() {
+      if (pdfLibPromise) return pdfLibPromise;
+      pdfLibPromise = (async () => {
+        try {
+          const mod = await import("/vendor/pdfjs/pdf.min.mjs");
+          mod.GlobalWorkerOptions.workerSrc = "/vendor/pdfjs/pdf.worker.min.mjs";
+          return mod;
+        } catch {
+          const cdnMod = await import("https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/build/pdf.min.mjs");
+          cdnMod.GlobalWorkerOptions.workerSrc = "https://cdn.jsdelivr.net/npm/pdfjs-dist@6.5.438/build/pdf.worker.min.mjs";
+          return cdnMod;
+        }
+      })();
+      return pdfLibPromise;
+    }
+
+    function updateZoomControls() {
+      pdfZoomLabel.textContent = `${Math.round(currentPdfZoom * 100)}%`;
+      const hasDoc = Boolean(currentPdfDoc);
+      pdfZoomOutBtn.disabled = !hasDoc || currentPdfZoom <= 0.6;
+      pdfZoomInBtn.disabled = !hasDoc || currentPdfZoom >= 2.2;
+      pdfZoomResetBtn.disabled = !hasDoc;
+    }
+
+    async function renderPdfPages(token) {
+      if (!currentPdfDoc || token !== pdfRenderToken) return;
+      pdfCanvasStack.innerHTML = "";
+      const total = currentPdfDoc.numPages;
+      pdfPageInfo.textContent = total === 1 ? "1 page" : `${total} pages`;
+      updateZoomControls();
+
+      const containerWidth = Math.max(280, (pdfModalBody.clientWidth || 840) - 48);
+      const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+
+      for (let pageNum = 1; pageNum <= total; pageNum++) {
+        if (token !== pdfRenderToken) return;
+        const page = await currentPdfDoc.getPage(pageNum);
+        const baseViewport = page.getViewport({ scale: 1 });
+        const fitScale = Math.min(containerWidth / baseViewport.width, 1.55);
+        const targetScale = fitScale * currentPdfZoom;
+        const viewport = page.getViewport({ scale: targetScale });
+
+        const wrap = document.createElement("div");
+        wrap.className = "pdf-page-wrap";
+        const canvas = document.createElement("canvas");
+        canvas.className = "pdf-page-canvas";
+        canvas.width = Math.floor(viewport.width * dpr);
+        canvas.height = Math.floor(viewport.height * dpr);
+        canvas.style.width = `${Math.floor(viewport.width)}px`;
+        canvas.style.height = `${Math.floor(viewport.height)}px`;
+
+        const ctx = canvas.getContext("2d");
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        wrap.appendChild(canvas);
+        pdfCanvasStack.appendChild(wrap);
+
+        await page.render({ canvasContext: ctx, viewport }).promise;
+      }
+      if (token === pdfRenderToken) {
+        pdfStatusBox.hidden = true;
+      }
+    }
+
+    function showPdfFallback(url) {
+      pdfPageInfo.textContent = "PDF Preview Fallback";
+      updateZoomControls();
+      pdfStatusBox.hidden = false;
+      pdfStatusBox.innerHTML = `
+        <span>Direct canvas preview could not load this PDF here.</span>
+        <span style="font-size: 0.84rem; color: var(--text-muted);">Use Open in New Tab or Download PDF below to view the file directly.</span>
+      `;
+      const existingObj = pdfCanvasStack.querySelector("object");
+      if (!existingObj) {
+        pdfCanvasStack.innerHTML = `<object class="pdf-viewer-frame" data="${escapeHtml(url)}" type="application/pdf"><p style="padding:20px;color:#94A3B8;text-align:center;">PDF preview not supported in this frame. Please click Open in New Tab or Download PDF below.</p></object>`;
+      }
+    }
+
+    async function openPdfModal(url, title, subtitle, triggerEl, verifyUrl) {
+      if (!url) return;
+      lastPdfTrigger = triggerEl || null;
+      const token = ++pdfRenderToken;
+
+      if (currentPdfDoc) {
+        try { await currentPdfDoc.destroy(); } catch {}
+        currentPdfDoc = null;
+      }
+      currentPdfZoom = 1;
+
+      pdfModalTitleEl.textContent = title || "Certificate";
+      pdfModalSubtitleEl.textContent = subtitle || "";
+      pdfOpenTabLink.href = url;
+      pdfDownloadLink.href = url;
+
+      if (verifyUrl) {
+        pdfVerifyLink.href = verifyUrl;
+        pdfVerifyLink.hidden = false;
+      } else {
+        pdfVerifyLink.href = "#";
+        pdfVerifyLink.hidden = true;
+      }
+
+      pdfCanvasStack.innerHTML = "";
+      pdfPageInfo.textContent = "Loading PDF...";
+      updateZoomControls();
+      pdfStatusBox.hidden = false;
+      pdfStatusBox.innerHTML = "<span>Rendering document preview...</span>";
+
+      pdfModalBackdrop.classList.add("is-open");
+      pdfModalBackdrop.setAttribute("aria-hidden", "false");
+      document.body.classList.add("modal-open");
+      pdfModalBody.scrollTop = 0;
+      pdfModalCloseBtn.focus();
+
+      try {
+        const [pdfjsLib, response] = await Promise.all([ensurePdfJs(), fetch(url)]);
+        if (token !== pdfRenderToken) return;
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const buffer = await response.arrayBuffer();
+        if (token !== pdfRenderToken) return;
+
+        const loadingTask = pdfjsLib.getDocument({ data: new Uint8Array(buffer) });
+        const doc = await loadingTask.promise;
+        if (token !== pdfRenderToken) {
+          try { await doc.destroy(); } catch {}
+          return;
+        }
+        currentPdfDoc = doc;
+        await renderPdfPages(token);
+      } catch {
+        if (token === pdfRenderToken) {
+          showPdfFallback(url);
+        }
+      }
+    }
+
+    function closePdfModal() {
+      pdfRenderToken++;
+      pdfModalBackdrop.classList.remove("is-open");
+      pdfModalBackdrop.setAttribute("aria-hidden", "true");
+      document.body.classList.remove("modal-open");
+      pdfCanvasStack.innerHTML = "";
+      if (currentPdfDoc) {
+        const docToDestroy = currentPdfDoc;
+        currentPdfDoc = null;
+        try { docToDestroy.destroy(); } catch {}
+      }
+      if (lastPdfTrigger && typeof lastPdfTrigger.focus === "function") {
+        lastPdfTrigger.focus();
+      }
+    }
+
+    /* =========================================================================
+       NAVIGATION, COPY EMAIL, SCROLL SPY & REVEAL
+       ========================================================================= */
+    function initEvents() {
+      // Filter buttons
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          applyFilter(btn.getAttribute("data-filter") || "all");
+        });
+      });
+
+      // Open project modal via delegation
+      document.getElementById("projectsGrid").addEventListener("click", (e) => {
+        if (!(e.target instanceof Element)) return;
+        const trigger = e.target.closest("[data-open-project]");
+        if (!trigger) return;
+        const idx = Number(trigger.getAttribute("data-open-project"));
+        if (!Number.isNaN(idx)) openProjectModal(idx, trigger);
+      });
+
+      // Open PDF viewer modal via delegation
+      document.addEventListener("click", (e) => {
+        if (!(e.target instanceof Element)) return;
+        const trigger = e.target.closest("[data-open-pdf]");
+        if (!trigger) return;
+        const url = trigger.getAttribute("data-open-pdf");
+        const title = trigger.getAttribute("data-pdf-title");
+        const subtitle = trigger.getAttribute("data-pdf-subtitle");
+        const verifyUrl = trigger.getAttribute("data-pdf-verify") || "";
+        openPdfModal(url, title, subtitle, trigger, verifyUrl);
+      });
+
+      pdfZoomOutBtn.addEventListener("click", () => {
+        if (!currentPdfDoc || currentPdfZoom <= 0.6) return;
+        currentPdfZoom = Math.max(0.6, Math.round((currentPdfZoom - 0.2) * 10) / 10);
+        renderPdfPages(pdfRenderToken);
+      });
+
+      pdfZoomInBtn.addEventListener("click", () => {
+        if (!currentPdfDoc || currentPdfZoom >= 2.2) return;
+        currentPdfZoom = Math.min(2.2, Math.round((currentPdfZoom + 0.2) * 10) / 10);
+        renderPdfPages(pdfRenderToken);
+      });
+
+      pdfZoomResetBtn.addEventListener("click", () => {
+        if (!currentPdfDoc) return;
+        currentPdfZoom = 1;
+        renderPdfPages(pdfRenderToken);
+      });
+
+      modalCloseBtn.addEventListener("click", closeProjectModal);
+      modalPrevBtn.addEventListener("click", () => openProjectModal(activeProjectIndex - 1));
+      modalNextBtn.addEventListener("click", () => openProjectModal(activeProjectIndex + 1));
+
+      modalBackdrop.addEventListener("click", (e) => {
+        if (e.target === modalBackdrop) closeProjectModal();
+      });
+
+      pdfModalCloseBtn.addEventListener("click", closePdfModal);
+      pdfModalBackdrop.addEventListener("click", (e) => {
+        if (e.target === pdfModalBackdrop) closePdfModal();
+      });
+
+      document.addEventListener("keydown", (e) => {
+        const isProjectOpen = modalBackdrop.classList.contains("is-open");
+        const isPdfOpen = pdfModalBackdrop.classList.contains("is-open");
+        if (!isProjectOpen && !isPdfOpen) return;
+
+        if (e.key === "Escape") {
+          e.preventDefault();
+          if (isPdfOpen) closePdfModal();
+          else closeProjectModal();
+          return;
+        }
+
+        if (e.key === "Tab") {
+          const activeDialog = isPdfOpen ? pdfModalDialog : modalDialog;
+          const focusables = getFocusableElements(activeDialog);
+          if (!focusables.length) return;
+          const first = focusables[0];
+          const last = focusables[focusables.length - 1];
+          if (e.shiftKey && document.activeElement === first) {
+            e.preventDefault();
+            last.focus();
+          } else if (!e.shiftKey && document.activeElement === last) {
+            e.preventDefault();
+            first.focus();
+          }
+        }
+      });
+
+      // Mobile drawer toggle
+      const mobileMenuBtn = document.getElementById("mobileMenuBtn");
+      const mobileDrawer = document.getElementById("mobileDrawer");
+
+      mobileMenuBtn.addEventListener("click", () => {
+        const isOpen = mobileDrawer.classList.toggle("is-open");
+        mobileMenuBtn.setAttribute("aria-expanded", String(isOpen));
+        mobileMenuBtn.setAttribute("aria-label", isOpen ? "Close navigation menu" : "Open navigation menu");
+      });
+
+      mobileDrawer.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileDrawer.classList.remove("is-open");
+          mobileMenuBtn.setAttribute("aria-expanded", "false");
+          mobileMenuBtn.setAttribute("aria-label", "Open navigation menu");
+        });
+      });
+
+      // Click-to-copy email
+      const copyEmailBtn = document.getElementById("copyEmailBtn");
+      const copyFeedback = document.getElementById("copyFeedback");
+      let copyTimer = null;
+
+      copyEmailBtn.addEventListener("click", async () => {
+        const email = "logeshwar.cse@ifet.ac.in";
+        try {
+          await navigator.clipboard.writeText(email);
+        } catch {
+          const input = document.createElement("input");
+          input.value = email;
+          document.body.appendChild(input);
+          input.select();
+          document.execCommand("copy");
+          document.body.removeChild(input);
+        }
+        copyFeedback.textContent = "Copied!";
+        clearTimeout(copyTimer);
+        copyTimer = setTimeout(() => {
+          copyFeedback.textContent = "";
+        }, 2200);
+      });
+
+      // Back to top button
+      const backToTopBtn = document.getElementById("backToTopBtn");
+      window.addEventListener("scroll", () => {
+        backToTopBtn.classList.toggle("is-visible", window.scrollY > 420);
+      }, { passive: true });
+
+      backToTopBtn.addEventListener("click", () => {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+
+      // Active section scroll spy
+      const navSections = ["projects", "about", "skills", "internship", "contact"];
+      const spyObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (!entry.isIntersecting) return;
+            const id = entry.target.getAttribute("id");
+            document.querySelectorAll("[data-nav]").forEach((el) => {
+              el.classList.toggle("is-active", el.getAttribute("data-nav") === id);
+            });
+          });
+        },
+        { rootMargin: "-30% 0px -55% 0px", threshold: 0.01 }
+      );
+
+      navSections.forEach((id) => {
+        const section = document.getElementById(id);
+        if (section) spyObserver.observe(section);
+      });
+
+      // Subtle reveal on scroll
+      const revealEls = document.querySelectorAll(".reveal");
+      if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        const revealObserver = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                revealObserver.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08 }
+        );
+        revealEls.forEach((el) => revealObserver.observe(el));
+      } else {
+        revealEls.forEach((el) => el.classList.add("is-visible"));
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("currentYear").textContent = String(new Date().getFullYear());
+      initProfilePhoto();
+      initResumeButton();
+      renderProjects();
+      renderInternshipCertificate();
+      renderCertifications();
+      initEvents();
+    });
+  </script>
+</body>
+</html>
